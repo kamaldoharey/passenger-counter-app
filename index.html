@@ -1,18 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Passenger Counter App</title>
-		<link rel="stylesheet" href="CSS/style.css" />
-	</head>
-	<body>
-		<h1>People Entered</h1>
-		<div id="text-result">0</div>
-		<button class="btn" onclick="btn_add()" id="btn-inc">Increment</button>
-		<button class="btn" onclick="btn_save()" id="btn-save">Save</button>
-		<h1>Saved Value <span id="saved_value">0</span></h1>
-		<script src="JS/index.js"></script>
-	</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Passenger Counter App</title>
+    <!-- Page styles -->
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <h1>People Entered</h1>
+    <!-- Current passenger count, updated by JS/index.js -->
+    <div id="text-result">0</div>
+    <!-- Adds 1 to the count -->
+    <button class="btn" onclick="btn_add()" id="btn-inc">Increment</button>
+    <!-- Saves the current count and resets the counter -->
+    <button class="btn" onclick="btn_save()" id="btn-save">Save</button>
+    <!-- Last saved count -->
+    <h1>Saved Value <span id="saved_value">0</span></h1>
+    <!-- Loaded at the end of body so the elements above already exist -->
+    <script src="JS/index.js"></script>
+  </body>
 </html>

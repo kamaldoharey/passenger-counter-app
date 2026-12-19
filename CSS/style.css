@@ -1,30 +1,35 @@
+/* Page layout: station photo as background, content stacked and centered */
 body {
-	background-image: url('../station.jpg');
-	background-size: cover;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
+  background-image: url("../station.jpg");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
+/* "Increment" button */
 #btn-inc {
-	background-color: darkred;
-	color: white;
-	margin-top: 1rem;
+  background-color: darkred;
+  color: white;
+  margin-top: 1rem;
 }
 
+/* "Save" button */
 #btn-save {
-	background-color: darkgreen;
-	color: white;
-	margin-top: 1rem;
+  background-color: darkgreen;
+  color: white;
+  margin-top: 1rem;
 }
 
+/* Shared styles for all buttons */
 .btn {
-	font-size: 1rem;
-	padding: 0.5em;
-	border-radius: 0.3em;
+  font-size: 1rem;
+  padding: 0.5em;
+  border-radius: 0.3em;
 }
 
+/* Large display of the current passenger count */
 #text-result {
-	font-size: 2rem;
-	font-family: 'Times New Roman', Times, Baskerville, Georgia, serif;
+  font-size: 2rem;
+  font-family: "Times New Roman", Times, Baskerville, Georgia, serif;
 }
